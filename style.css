@@ -1,0 +1,313 @@
+
+/* ==========================================
+   PALETA SOFT PASTEL & DREAMY
+   ========================================== */
+:root {
+    /* Fondo degradado estilo atardecer pastel */
+    --fondo-dreamy: linear-gradient(135deg, #fff0f5 0%, #ffe4e1 50%, #f3e5f5 100%);
+    
+    /* Cuadro rosado suave estilo cristal */
+    --rosa-tarjeta: rgba(255, 240, 245, 0.85);
+    --rosa-borde: rgba(255, 182, 193, 0.6);
+    --rosa-brillo-borde: #ffffff;
+    
+    /* Colores acento y tipografía */
+    --rosa-pastel-fuerte: #ff6b8b;
+    --morado-suave: #9c27b0;
+    --texto: #4a3e43;
+    --texto-secundario: #7a6e73;
+    --blanco: #f1cccc;
+
+    /* Sombras luminosas */
+    --sombra-soft: 0 8px 32px 0 rgba(255, 105, 180, 0.12);
+    --sombra-hover: 0 12px 35px 0 rgba(255, 105, 180, 0.25);
+    --sombra-glow: 0 0 20px rgba(255, 107, 139, 0.5);
+}
+
+/* ==========================================
+   RESET Y BASE
+   ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background: var(--fondo-dreamy);
+    background-attachment: fixed;
+    color: var(--texto);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* ==========================================
+   ENCABEZADO
+   ========================================== */
+header {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    text-align: center;
+    padding: 40px 20px;
+    box-shadow: var(--sombra-soft);
+    border-bottom: 2px solid var(--rosa-borde);
+}
+
+header h1 {
+    font-family: 'Comfortaa', cursive;
+    color: var(--rosa-pastel-fuerte);
+    font-size: 2.7rem;
+    font-weight: 700;
+    letter-spacing: -1px;
+    margin-bottom: 6px;
+}
+
+header h2 {
+    font-size: 1.1rem;
+    color: var(--texto-secundario);
+    font-weight: 500;
+    margin-bottom: 16px;
+}
+
+.integrantes {
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: var(--rosa-pastel-fuerte);
+    background: var(--blanco);
+    display: inline-block;
+    padding: 8px 24px;
+    border-radius: 50px;
+    border: 1px solid var(--rosa-borde);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+}
+
+/* ==========================================
+   MENÚ DE NAVEGACIÓN
+   ========================================== */
+nav {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(12px);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid var(--rosa-borde);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px 15px;
+}
+
+nav a {
+    font-family: 'Comfortaa', cursive;
+    text-decoration: none;
+    color: var(--texto);
+    font-weight: 700;
+    font-size: 0.95rem;
+    padding: 10px 22px;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background: linear-gradient(45deg, #ff758c, #ff7eb3);
+    color: var(--blanco);
+    box-shadow: var(--sombra-glow);
+    transform: translateY(-2px);
+}
+
+/* ==========================================
+   CONTENEDOR Y CUADRO ROSADO PASTEL
+   ========================================== */
+.container {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Cuadro Rosado Flotante */
+section, 
+.video-container {
+    background: var(--rosa-tarjeta);
+    backdrop-filter: blur(8px);
+    border: 2px solid var(--rosa-borde);
+    border-radius: 28px;
+    padding: 35px;
+    margin-bottom: 35px;
+    box-shadow: var(--sombra-soft);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+section:hover, 
+.video-container:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--sombra-hover);
+    border-color: var(--rosa-pastel-fuerte);
+}
+
+/* Títulos con diseño moderno */
+h2 {
+    font-family: 'Comfortaa', cursive;
+    color: var(--rosa-pastel-fuerte);
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+    text-align: center;
+    letter-spacing: -0.5px;
+}
+
+h3 {
+    font-family: 'Comfortaa', cursive;
+    color: var(--texto);
+    font-size: 1.2rem;
+    margin: 15px 0 10px 0;
+    text-align: center;
+}
+
+p {
+    margin-bottom: 18px;
+    color: var(--texto-secundario);
+    font-size: 1rem;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+/* ==========================================
+   IMÁGENES Y GALERÍA
+   ========================================== */
+.image-box {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.image-box img {
+    max-width: 250px;
+    width: 100%;
+    height: auto;
+    border-radius: 22px;
+    border: 4px solid var(--blanco);
+    box-shadow: var(--sombra-soft);
+    transition: transform 0.3s ease;
+}
+
+.image-box img:hover {
+    transform: scale(1.05);
+}
+
+.grid-imagenes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin: 25px 0;
+}
+
+.grid-imagenes img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 4px solid var(--blanco);
+    box-shadow: var(--sombra-soft);
+    transition: transform 0.3s ease;
+}
+
+.grid-imagenes img:hover {
+    transform: translateY(-5px) scale(1.03);
+}
+
+/* ==========================================
+   DESARROLLADORES
+   ========================================== */
+.perfil-card {
+    text-align: center;
+}
+
+.perfil-card img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid var(--blanco);
+    box-shadow: 0 10px 25px rgba(255, 107, 139, 0.2);
+    margin: 10px auto 20px auto;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.perfil-card:hover img {
+    transform: scale(1.06);
+}
+
+.info-institucion {
+    background: var(--blanco);
+    padding: 16px;
+    border-radius: 18px;
+    margin-top: 20px;
+    color: var(--rosa-pastel-fuerte);
+    font-family: 'Comfortaa', cursive;
+    font-size: 1rem;
+    font-weight: 700;
+    text-align: center;
+    border: 1px solid var(--rosa-borde);
+}
+
+/* ==========================================
+   VIDEOS MULTIMEDIA
+   ========================================== */
+.video-container iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    border-radius: 20px;
+    border: 3px solid var(--blanco);
+    box-shadow: var(--sombra-soft);
+    margin-top: 10px;
+}
+
+/* ==========================================
+   BOTONES
+   ========================================== */
+#enlaces ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+#enlaces a {
+    font-family: 'Comfortaa', cursive;
+    color: var(--blanco);
+    font-size: 1rem;
+    font-weight: 700;
+    text-decoration: none;
+    background: linear-gradient(135deg, #ff758c 0%, #ff7eb3 100%);
+    padding: 14px 32px;
+    border-radius: 50px;
+    display: inline-block;
+    box-shadow: 0 6px 20px rgba(255, 117, 140, 0.3);
+    transition: all 0.3s ease;
+}
+
+#enlaces a:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--sombra-glow);
+}
+
+/* ==========================================
+   FOOTER
+   ========================================== */
+footer {
+    background: var(--blanco);
+    text-align: center;
+    padding: 25px 20px;
+    border-top: 1px solid var(--rosa-borde);
+    color: var(--texto-secundario);
+    font-size: 0.9rem;
+}
